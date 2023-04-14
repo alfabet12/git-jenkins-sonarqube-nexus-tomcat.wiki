@@ -74,9 +74,10 @@ RUN_AS_USER=admin1
 ```
 
 ### b. Sonarqube activation 
+``` 
 ./sonar.sh start 
 ./sonar.sh status
-
+``` 
 
 
 
